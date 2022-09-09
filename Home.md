@@ -17,7 +17,7 @@ The progress in the project:
 * Database flowchart like what type of data is used for students, administrator and companies.
 * identification of fake database of student and companies 
 * Flow chat of the project. 
-![Flow chart](C:\Users\s546655\Desktop\GDP1)
+![Flow chart](https://github.com/anushaporeddy030697/student_internship_management/blob/main/FLOW%20CHART.png)
 * creation of project home page still in progress.
 
 
