@@ -1,1 +1,23 @@
-Welcome to the student_internship_management wiki!
+Welcome to the Student Internship Management System wiki!
+
+# Introduction to the project
+
+A project on the **Student Internship Management System** is being developed by a group of 5 people. Our project is designed to help students and recent graduates who are normally interested in gaining experience by honing their talents in a certain industry discover employment and apply to them.
+
+Details of the Project:
+The project's goal is to build a website that lists internship opportunities for students. We build interfaces for students, faculty, and companies so that students may apply for jobs, companies can post job offers, and faculties can approve or disapprove both student applications and company job postings. Three login pages are made for students, faculty, and companies. They must create an account in order to use the app, which they may do by visiting the login page.
+
+# week1(Aug29-sept2)
+
+The first idea, a student internship management system, and the second, a food delivery application, were both suggested by our team. With team member input, we have decided to develop a project **Student Internship Management System**. We discussed the project's broad outline and how to get started, including database collecting, backend work, and frontend development.
+
+# week2(sept5-sept9)
+
+The progress in the project: 
+* Database flowchart like what type of data is used for students, administrator and companies.
+* identification of fake database of student and companies 
+* Flow chat of the project. 
+![Flow chart](C:\Users\s546655\Desktop\GDP1)
+* creation of project home page still in progress.
+
+
