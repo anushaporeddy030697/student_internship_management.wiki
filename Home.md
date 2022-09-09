@@ -4,7 +4,7 @@ Welcome to the Student Internship Management System wiki!
 
 A project on the **Student Internship Management System** is being developed by a group of 5 people. Our project is designed to help students and recent graduates who are normally interested in gaining experience by honing their talents in a certain industry discover employment and apply to them.
 
-Details of the Project:
+# Details of the Project:
 The project's goal is to build a website that lists internship opportunities for students. We build interfaces for students, faculty, and companies so that students may apply for jobs, companies can post job offers, and faculties can approve or disapprove both student applications and company job postings. Three login pages are made for students, faculty, and companies. They must create an account in order to use the app, which they may do by visiting the login page.
 
 # week1(Aug29-sept2)
