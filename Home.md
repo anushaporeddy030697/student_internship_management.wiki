@@ -28,5 +28,14 @@ The progress in the project:
 * working on Entity-Relation diagram for database storage.
 * Going through functionalities to create connection between frontend and database this still in progress. 
 
+# week4(sept19-sept23)
+
+The progress in the project: 
+* Completed database Schema
+* Working on the functionality for connecting data to database
+* Working on the RESTful API with node.js
+* Need to make changes in the Home page
+
+
 
 
