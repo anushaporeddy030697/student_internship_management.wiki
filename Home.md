@@ -20,7 +20,7 @@ The progress in the project:
 [flow_chart](https://github.com/anushaporeddy030697/student_internship_management/blob/main/FLOW%20CHART.png)
 * creation of project home page still in progress.
 
-# week3(sept12-sept16)
+# week3(sept12-sept16) 09 :20
 
 The progress in the project: 
 * Added buttons to the home page.
@@ -28,7 +28,7 @@ The progress in the project:
 * working on Entity-Relation diagram for database storage.
 * Going through functionalities to create connection between frontend and database this still in progress. 
 
-# week4(sept19-sept23)
+# week4(sept19-sept23) 09:20
 
 The progress in the project: 
 * Completed database Schema
