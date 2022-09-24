@@ -31,10 +31,11 @@ The progress in the project:
 # week4(sept19-sept23) 09:20
 
 The progress in the project: 
-* Completed database Schema
-* Working on the functionality for connecting data to database
-* Working on the RESTful API with node.js
-* Need to make changes in the Home page
+* Final database Schema is pushed to repository[Final ER_digram](https://github.com/anushaporeddy030697/student_internship_management/blob/main/Database/modified%20ER%20diagram.png)
+* Successfully completed establishing connection between database and frontend using MongoDB.
+* Completed creating signup page and shown the registered database in backend.
+* Created login page and able to give credentials and given a text like "Welcome Users", when they click sign-in button.
+* Need to work on home pages.
 
 
 
