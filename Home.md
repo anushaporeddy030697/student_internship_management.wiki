@@ -37,6 +37,10 @@ The progress in the project:
 * Created login page and able to give credentials and given a text like "Welcome Users", when they click sign-in button.
 * Need to work on home pages.
 
+# week5(sept26-sept30)
+* Gathering information regarding how to post the jobs in company login page.
+* Need to work on functionality of company login page and how students can post their jobs.
+
 
 
 
