@@ -40,6 +40,8 @@ The progress in the project:
 # week5(sept26-sept30)
 * Gathering information regarding how to post the jobs in company login page.
 * Need to work on functionality of company login page and how students can post their jobs.
+* prepared power point presentation for the workshop.
+* presented the new skills and technologies that we learnt in developing the project.
 
 
 
