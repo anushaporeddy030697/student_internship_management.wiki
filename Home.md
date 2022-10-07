@@ -43,6 +43,13 @@ The progress in the project:
 * prepared power point presentation for the workshop.
 * presented the new skills and technologies that we learnt in developing the project.
 
+# week6(Oct3-Oct7)
+
+* Prepared PPT presentation for the workshop.
+* Presented the presentation of our project in workshop.
+* Presented the project, lessons learnt during the project and technologies.
+* Presented PPT presentation for mid term.
+
 
 
 
