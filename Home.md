@@ -48,7 +48,7 @@ The progress in the project:
 * Prepared PPT presentation for the workshop.
 * Presented the presentation of our project in workshop.
 * Presented the project, lessons learnt during the project and technologies.
-* Presented PPT presentation for mid term.
+* Presented PPT presentation for mid term. [mid_term_presentation_doc](https://github.com/anushaporeddy030697/student_internship_management/blob/main/Presentation%20Docs/STUDENT_INTERNSHIP_MANAGEMENT_SYSTEM%20(1)%20(1).pptx)
 
 
 
