@@ -45,7 +45,7 @@ The progress in the project:
 
 # week6(Oct3-Oct7)
 
-* Prepared PPT presentation for the workshop.
+* Prepared PPT presentation for the workshop. [Workshop_presentation_doc](https://github.com/anushaporeddy030697/student_internship_management/tree/main/Presentation%20Docs)
 * Presented the presentation of our project in workshop.
 * Presented the project, lessons learnt during the project and technologies.
 * Presented PPT presentation for mid term. [mid_term_presentation_doc](https://github.com/anushaporeddy030697/student_internship_management/tree/main/Presentation%20Docs)
