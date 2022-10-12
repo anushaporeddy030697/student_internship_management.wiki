@@ -50,6 +50,12 @@ The progress in the project:
 * Presented the project, lessons learnt during the project and technologies.
 * Presented PPT presentation for mid term. [mid_term_presentation_doc](https://github.com/anushaporeddy030697/student_internship_management/tree/main/Presentation%20Docs)
 
+# Week7(Oct10-Oct14)
+
+* Job posting functionalities are working successfully.
+* Students are able to see jobs posted in their accounts.
+* Created Admin base dashboard page.
+
 
 
 
