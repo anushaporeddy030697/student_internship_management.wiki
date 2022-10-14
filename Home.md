@@ -7,6 +7,20 @@ A project on the **Student Internship Management System** is being developed by 
 # Details of the Project:
 The project's goal is to build a website that lists internship opportunities for students. We build interfaces for students, faculty, and companies so that students may apply for jobs, companies can post job offers, and faculties can approve or disapprove both student applications and company job postings. Three login pages are made for students, faculty, and companies. They must create an account in order to use the app, which they may do by visiting the login page.
 
+<table>
+<thead>
+  <tr>
+     <th>week1(Aug29-sept2)</th>
+     <th>week2(sept5-sept9)</th>
+     <th>week3(sept12-sept16)</th>
+     <th>week4(sept19-sept23)</th>
+     <th>week5(sept26-sept30)</th>
+     <th>week6(Oct3-Oct7)</th>
+     <th>Week7(Oct10-Oct14)</th>
+  </tr>
+</thead>
+<tbody>
+
 # week1(Aug29-sept2) 09:30
 
 The first idea, a student internship management system, and the second, a food delivery application, were both suggested by our team. With team member input, we have decided to develop a project **Student Internship Management System**. We discussed the project's broad outline and how to get started, including database collecting, backend work, and frontend development.
@@ -55,6 +69,9 @@ The progress in the project:
 * Job posting functionalities are working successfully.
 * Students are able to see jobs posted in their accounts.
 * Created Admin base dashboard page.
+
+</table>
+
 
 
 
