@@ -20,19 +20,26 @@ The project's goal is to build a website that lists internship opportunities for
   </tr>
 </thead>
 <tbody>
-
-# week1(Aug29-sept2) 09:30
-
-The first idea, a student internship management system, and the second, a food delivery application, were both suggested by our team. With team member input, we have decided to develop a project **Student Internship Management System**. We discussed the project's broad outline and how to get started, including database collecting, backend work, and frontend development.
-
-# week2(sept5-sept9) 09:20
-
-The progress in the project: 
-* Database flowchart like what type of data is used for students, administrator and companies.
-* identification of fake database of student and companies 
-* Flow chat of the project. 
-[flow_chart](https://github.com/anushaporeddy030697/student_internship_management/blob/main/FLOW%20CHART.png)
-* creation of project home page still in progress.
+  <tr>
+      <td>**Project proposals:**<br>1.Student Internship Management System<br>2.Food Delivery Application</td>
+      <td>Done with database flowchart of the project.</td>
+  </tr>
+  <tr>
+      <td>**Project selected:**<br>1.Student Internship Management System.</td>
+      <td>Identification of phony student and company databases.</td>
+  </tr>
+  <tr>
+      <td>**Project Blue-Print:**<br>1.Frontend<br>2.Backend<br>3.Database</td>
+      <td>project flow chart<br>[flow_chart](https://github.com/anushaporeddy030697/student_internship_management/blob/main/FLOW%20CHART.png)</td>
+  </tr>
+  <tr>
+      <td>**Languages Used**<br>1.Frontend - HTML, CSS, Java-Script<br>2.Backend - Node.js, Express.js<br>3.Database - MongoDB</td>
+      <td>Development of project home page still in progress.</td>
+  </tr>
+  <tr>
+      <td>**Tools Used**<br>1.Visual Studio Code<br>2.Studio 3T</td>
+      <td>NA</td>
+  </tr>
 
 # week3(sept12-sept16) 09 :20
 
