@@ -21,23 +21,23 @@ The project's goal is to build a website that lists internship opportunities for
 </thead>
 <tbody>
   <tr>
-      <td>**Project proposals:**<br>1.Student Internship Management System<br>2.Food Delivery Application</td>
+      <td><b>Project proposals:</b><ul><li>Student internship management system.</li><li>Food Delivery Application.</li><ul></td>
       <td>Done with database flowchart of the project.</td>
   </tr>
   <tr>
-      <td>**Project selected:**<br>1.Student Internship Management System.</td>
+      <td><b>Project selected:</b><br><ul><li>Student Internship Management System.</li><ul></td>
       <td>Identification of phony student and company databases.</td>
   </tr>
   <tr>
-      <td>**Project Blue-Print:**<br>1.Frontend<br>2.Backend<br>3.Database</td>
+      <td><b>Project Blue-Print:</b><br>1.Frontend<br>2.Backend<br>3.Database</td>
       <td>project flow chart<br>[flow_chart](https://github.com/anushaporeddy030697/student_internship_management/blob/main/FLOW%20CHART.png)</td>
   </tr>
   <tr>
-      <td>**Languages Used**<br>1.Frontend - HTML, CSS, Java-Script<br>2.Backend - Node.js, Express.js<br>3.Database - MongoDB</td>
+      <td><b>Languages Used</b><br>1.Frontend - HTML, CSS, Java-Script<br>2.Backend - Node.js, Express.js<br>3.Database - MongoDB</td>
       <td>Development of project home page still in progress.</td>
   </tr>
   <tr>
-      <td>**Tools Used**<br>1.Visual Studio Code<br>2.Studio 3T</td>
+      <td><b>Tools Used</b><br>1.Visual Studio Code<br>2.Studio 3T</td>
       <td>NA</td>
   </tr>
 
