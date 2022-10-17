@@ -13,7 +13,7 @@ The project's goal is to build a website that lists internship opportunities for
 
 </ul>
 
-<p><a name = "Week1 progress">
+<p><a name="Week1 progress">
 # week1(Aug29-sept2)
 
 * Project proposals: Student internship management system and Food Delivery Application.
@@ -22,7 +22,7 @@ The project's goal is to build a website that lists internship opportunities for
 * Languages Used: Frontend - HTML, CSS, Java-Script, Backend - Node.js, Express.js and Database - MongoDB.
 * Tools Used: Visual Studio Code, Studio 3T</a></p>
 
-<p><a name = "Week2 progress">
+<p><a name="Week2 progress">
 # week2(sept5-sept9)
 
 * Done with database flowchart of the project.
