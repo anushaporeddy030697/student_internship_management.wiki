@@ -33,33 +33,43 @@ The project's goal is to build a website that lists internship opportunities for
 * Identification of phony student and company databases.
 * project flow chart <a href="https://github.com/anushaporeddy030697/student_internship_management/blob/main/Database/FLOW%20CHART.png"><b>Flow chart Link</a>
 * Development of project home page still in progress.</a><p>
+
 <p><a name="Week3">
 <b>week3(sept12-sept16)</b>
+
 * Added buttons to the home page.
 * Created login page by adding animations to it using CSS.
 * working on Entity-Relation diagram for database storage.
 * Going through functionalities to create connection between frontend and database this still in progress.</a><p>
+
 <p><a name="Week4">
 <b>Week4(sept19-sept23)</b>
+
 * Final database Schema <a href="https://github.com/anushaporeddy030697/student_internship_management/blob/main/Database/modified%20ER%20diagram.png"><b>Final DB schema</b></a>
 * Successfully completed establishing connection between database and frontend using MongoDB.
 * Completed creating signup page for all three different users and showed in MongoDB.
 * Created login page and given a text like "Welcome Users" on the dashboard when they click on sign-in button.
 * Need to work on home pages.</a><p>
+
 <p><a name="Week5">
 <b>week5(sept26-sept30)</b>
+
 * Gathering information regarding how to post the jobs in company login page.
 * Need to work on functionality of company login page and how students can post their jobs.
 * prepared power point presentation for the workshop.
 * presented the new skills and technologies that we learnt in developing the project.</a></p>
+
 <p><a name="Week6">
 <b>week6(Oct3-Oct7)</b>
+
 * Prepared PPT presentation for the workshop. <a href = "https://github.com/anushaporeddy030697/student_internship_management/tree/main/Presentation%20Docs"><b>Workshop_presentation_doc</b></a>
 * Presented the presentation of our project in workshop.
 * Presented the project, lessons learnt during the project and technologies.
 * Presented PPT presentation for mid term. <a href = "https://github.com/anushaporeddy030697/student_internship_management/tree/main/Presentation%20Docs"><b>mid_term_presentation_doc</b></a></a><p>
+
 <p><a name="Week7">
 <b>Week7(Oct10-Oct14)</b>
+
 * Able to post job advertisements.
 * functionality for visibility of job posts in students account is done. 
 * Job posting database is stored in MongoDB. 
