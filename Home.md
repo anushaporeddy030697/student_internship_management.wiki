@@ -8,17 +8,17 @@ A project on the **Student Internship Management System** is being developed by 
 The project's goal is to build a website that lists internship opportunities for students. We build interfaces for students, faculty, and companies so that students may apply for jobs, companies can post job offers, and faculties can approve or disapprove both student applications and company job postings. Three login pages are made for students, faculty, and companies. They must create an account in order to use the app, which they may do by visiting the login page.
 
 <ol><b>Weekly Progress</b>
-<li><a href ="#Week1">week1(Aug29-sept2)</a></li>
-<li><a href ="#Week2">week2(sept5-sept9)</a></li>
-<li><a href ="#Week3">week3(sept12-sept16)</a></li>
-<li><a href ="#Week4">week4(sept19-sept23)</a></li>
-<li><a href ="#Week5">week5(sept26-sept30)</a></li>
+<li><a href ="#Week1">week1(Aug29-Sept2)</a></li>
+<li><a href ="#Week2">week2(Sept5-Sept9)</a></li>
+<li><a href ="#Week3">week3(Sept12-Sept16)</a></li>
+<li><a href ="#Week4">week4(Sept19-Sept23)</a></li>
+<li><a href ="#Week5">week5(Sept26-Sept30)</a></li>
 <li><a href ="#Week6">week6(Oct3-Oct7)</a></li>
-<li><a href ="#Week7">Week7(Oct10-Oct14)</a></li>
+<li><a href ="#Week7">week7(Oct10-Oct14)</a></li>
 </ol>
 
 <p><a name="Week1">
-<b>week1(Aug29-sept2)</b>
+<b>week1(Aug29-Sept2)</b>
 
 * Project proposals: Student internship management system and Food Delivery Application.
 * Project selected: Student Internship Management System.
@@ -27,7 +27,7 @@ The project's goal is to build a website that lists internship opportunities for
 * Tools Used: Visual Studio Code, Studio 3T</a></p>
 
 <p><a name="Week2">
-<b>week2(sept5-sept9)</b>
+<b>week2(Sept5-Sept9)</b>
 
 * Done with database flowchart of the project.
 * Identification of phony student and company databases.
@@ -35,7 +35,7 @@ The project's goal is to build a website that lists internship opportunities for
 * Development of project home page still in progress.</a><p>
 
 <p><a name="Week3">
-<b>week3(sept12-sept16)</b>
+<b>week3(Sept12-Sept16)</b>
 
 * Added buttons to the home page.
 * Created login page by adding animations to it using CSS.
@@ -43,7 +43,7 @@ The project's goal is to build a website that lists internship opportunities for
 * Going through functionalities to create connection between frontend and database this still in progress.</a><p>
 
 <p><a name="Week4">
-<b>Week4(sept19-sept23)</b>
+<b>Week4(Sept19-Sept23)</b>
 
 * Final database Schema <a href="https://github.com/anushaporeddy030697/student_internship_management/blob/main/Database/modified%20ER%20diagram.png"><b>Final DB schema</b></a>
 * Successfully completed establishing connection between database and frontend using MongoDB.
@@ -52,7 +52,7 @@ The project's goal is to build a website that lists internship opportunities for
 * Need to work on home pages.</a><p>
 
 <p><a name="Week5">
-<b>week5(sept26-sept30)</b>
+<b>week5(Sept26-Sept30)</b>
 
 * Gathering information regarding how to post the jobs in company login page.
 * Need to work on functionality of company login page and how students can post their jobs.
