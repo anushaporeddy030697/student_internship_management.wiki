@@ -15,6 +15,7 @@ The project's goal is to build a website that lists internship opportunities for
 <li><a href ="#Week5">week5(Sept26-Sept30)</a></li>
 <li><a href ="#Week6">week6(Oct3-Oct7)</a></li>
 <li><a href ="#Week7">week7(Oct10-Oct14)</a></li>
+<li><a href ="#Week8">week8(Oct17-Oct21)</a></li>
 </ol>
 
 <p><a name="Week1">
@@ -75,6 +76,13 @@ The project's goal is to build a website that lists internship opportunities for
 * Job posting database is stored in MongoDB. 
 * Created Admin dashboard page.</a></p>
 
+<p><a name="Week8">
+<b>Week8(Oct17-Oct21)</b>
+
+* Added more fields in student page
+* functionality for student page and verified data is stored in the database 
+* Added fields to the company page 
+* Worked on logout for all devices</a></p>
 
 
 
