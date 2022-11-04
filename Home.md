@@ -17,6 +17,7 @@ The project's goal is to build a website that lists internship opportunities for
 <li><a href ="#Week7">week7(Oct10-Oct14)</a></li>
 <li><a href ="#Week8">week8(Oct17-Oct21)</a></li>
 <li><a href ="#Week9">week9(Oct24-Oct28)</a></li>
+<li><a href ="#Week10">week10(Oct31-Nov04)</a></li>
 </ol>
 
 <p><a name="Week1">
@@ -86,7 +87,7 @@ The project's goal is to build a website that lists internship opportunities for
 * Worked on logout for all devices</a></p>
 
 <p><a name="Week9">
-<b>Week8(Oct24-Oct28)</b>
+<b>Week9(Oct24-Oct28)</b>
 
 * End point for user logout is implemented.
 * Functionality for student application form.
@@ -94,6 +95,16 @@ The project's goal is to build a website that lists internship opportunities for
 * Changed static to dynamic data in all dashboards.
 * Restricted the student resume to portable document format.
 * Added field for file upload in company job post advertisement.  </a></p>
+
+<p><a name="Week10">
+<b>Week10(Oct31-Nov04)</b>
+
+* Student could able to see the job posts and apply for it.
+* Successfully completed database schema of student application in companies page
+* Functionality to store company job application form data base in backend.
+* Worked on application status with three buttons added accepted, rejected and Qualified for the next round
+* Completed the false condition for the password if password is incorrect
+* Successfully completed the endpoint logout.  </a></p>
 
 
 
