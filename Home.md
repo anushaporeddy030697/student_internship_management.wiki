@@ -112,8 +112,10 @@ The project's goal is to build a website that lists internship opportunities for
 * Contact page edition in home page
 * mail confirmation for resetting password if incase he forget the password
 * successfully updated the profile page
-* mid term presentation ppt
-* workshop presentation ppt </a></p>
+*  Prepared PPT presentation for the midterm2. <a href = "https://github.com/anushaporeddy030697/student_internship_management/tree/main/Presentation%20Docs"><b>midterm2_presentation_doc</b></a>
+*  Prepared PPT presentation for the workshop. <a href = "https://github.com/anushaporeddy030697/student_internship_management/tree/main/Presentation%20Docs"><b>Workshop_presentation2_doc</b></a>
+
+ </a></p>
 
 
 
