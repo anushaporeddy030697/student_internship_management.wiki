@@ -109,7 +109,11 @@ The project's goal is to build a website that lists internship opportunities for
 <p><a name="Week11">
 <b>Week10(Oct7-Nov11)</b>
 
-*  </a></p>
+* Contact page edition in home page
+* mail confirmation for resetting password if incase he forget the password
+* successfully updated the profile page
+* mid term presentation ppt
+* workshop presentation ppt </a></p>
 
 
 
