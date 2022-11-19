@@ -112,10 +112,17 @@ The project's goal is to build a website that lists internship opportunities for
 * Contact page edition in home page
 * mail confirmation for resetting password if incase he forget the password
 * successfully updated the profile page
-*  Prepared PPT presentation for the midterm2. <a href = "https://github.com/anushaporeddy030697/student_internship_management/tree/main/Presentation%20Docs"><b>midterm2_presentation_doc</b></a>
-*  Prepared PPT presentation for the workshop. <a href = "https://github.com/anushaporeddy030697/student_internship_management/tree/main/Presentation%20Docs"><b>Workshop_presentation2_doc</b></a>
+* Prepared PPT presentation for the midterm2. <a href = "https://github.com/anushaporeddy030697/student_internship_management/tree/main/Presentation%20Docs"><b>midterm2_presentation_doc</b></a>
+* Prepared PPT presentation for the workshop. <a href = "https://github.com/anushaporeddy030697/student_internship_management/tree/main/Presentation%20Docs"><b>Workshop_presentation2_doc</b></a>
 
  </a></p>
+
+<p><a name="Week12">
+<b>Week10(Nov14-Nov18)</b>
+
+* Done with contact page frontend part.
+* Done with functionality for admin block or unblock the bogus data.
+* Done with functionality for mailing once account is signup.</a></p>
 
 
 
