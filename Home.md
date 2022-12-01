@@ -132,7 +132,8 @@ The project's goal is to build a website that lists internship opportunities for
 
 * Successfully completed the profile field in student, company and admin pages.
 * We have added company name that should be displayed in student page while applying to companies
-* We have completed the database functionality regarding profile in student page</a></p>
+* We have completed the database functionality regarding profile in student page
+* Students can get notification if their job is accepted or not.</a></p>
 
 
 
