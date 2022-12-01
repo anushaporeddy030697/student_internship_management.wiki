@@ -18,6 +18,8 @@ The project's goal is to build a website that lists internship opportunities for
 <li><a href ="#Week8">week8(Oct17-Oct21)</a></li>
 <li><a href ="#Week9">week9(Oct24-Oct28)</a></li>
 <li><a href ="#Week10">week10(Oct31-Nov04)</a></li>
+<li><a href ="#Week11">week11(Oct7-Nov11)</a></li>
+<li><a href ="#Week12">Week12(Nov14-Nov18)</a></li>
 </ol>
 
 <p><a name="Week1">
@@ -107,7 +109,7 @@ The project's goal is to build a website that lists internship opportunities for
 * Successfully completed the endpoint logout.  </a></p>
 
 <p><a name="Week11">
-<b>Week10(Oct7-Nov11)</b>
+<b>Week11(Oct7-Nov11)</b>
 
 * Contact page edition in home page
 * mail confirmation for resetting password if incase he forget the password
@@ -118,11 +120,18 @@ The project's goal is to build a website that lists internship opportunities for
  </a></p>
 
 <p><a name="Week12">
-<b>Week10(Nov14-Nov18)</b>
+<b>Week12(Nov14-Nov18)</b>
 
 * Done with contact page frontend part.
 * Done with functionality for admin block or unblock the bogus data.
 * Done with functionality for mailing once account is signup.</a></p>
+
+<p><a name="Week13">
+<b>Week13(Nov21-Nov25)</b>
+
+* Successfully completed the profile field in student, company and admin pages.
+* We have added company name that should be displayed in student page while applying to companies
+* We have completed the database functionality regarding profile in student page</a></p>
 
 
 
