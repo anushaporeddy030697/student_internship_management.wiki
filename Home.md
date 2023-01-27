@@ -22,6 +22,11 @@ The project's goal is to build a website that lists internship opportunities for
 <li><a href ="#Week12">Week12(Nov14-Nov18)</a></li>
 <li><a href ="#Week13">Week13(Nov21-Nov25)</a></li>
 </ol>
+<hr>
+<ol>
+<li><a href ="#Week1">Week1(Jan16-Jan20)</a></li>
+<li><a href ="#Week2">Week2(Jan20-Jan27)</a></li>
+</ol>
 
 <p><a name="Week1">
 <b>week1(Aug29-Sept2)</b>
@@ -134,6 +139,23 @@ The project's goal is to build a website that lists internship opportunities for
 * We have added company name that should be displayed in student page while applying to companies
 * We have completed the database functionality regarding profile in student page
 * Students can get notification if their job is accepted or not.</a></p>
+<hr>
+
+<p><a name="Week1">
+<b>Week1(Jan16-Jan20)</b>
+
+* Search bar functionality in student page for sorting job posts
+* Thought of adding chat box functionality and need to work on it.
+* Admin role power misusage problem need to sort out by figuring out the solution.
+* </a></p>
+
+<p><a name="Week2">
+<b>Week2(Jan20-Jan27)</b>
+
+* Search bar functionality in student page for sorting job posts is done.
+* Search bar functionality in company page for sorting job posts is in progress.
+* Admin role power misusage problem is done.
+* Added FAQ's page in home page.</a></p>
 
 
 
